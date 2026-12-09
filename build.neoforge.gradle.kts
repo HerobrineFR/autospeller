@@ -1,7 +1,7 @@
 plugins {
 	id("mod-platform")
 	id("net.neoforged.moddev")
-	kotlin("jvm") version "2.3.21"
+	kotlin("jvm") version "2.5.0"
 }
 
 kotlin {
